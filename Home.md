@@ -1,5 +1,6 @@
 # Designing RESTful APIs
 Proyecto final
+[@etgregor](https://twitter.com/ETGregor)
 
 ## Tecnologías
 
@@ -11,5 +12,7 @@ Python 2.7.10
 
 [Google Authentication](https://console.developers.google.com/)
 
+[Google Maps Geocoding API](https://console.developers.google.com/)
 
+[Foursquare API](https://developer.foursquare.com/)
 
