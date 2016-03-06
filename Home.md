@@ -6,7 +6,7 @@ Proyecto final
 
 Python 2.7.10
 
-[redis](http://redis.io/)
+[Database Redis](http://redis.io/)
 
 [Oauth2.0](https://en.wikipedia.org/wiki/OAuth#OAuth_2.0)
 
